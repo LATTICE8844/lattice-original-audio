@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "transport": "unaltered WAV byte ranges; original 32-bit floating point PCM; no conversion",
+  "tracks": {
+    "TEAR_OUT_THE_LIGHT": {
+      "name": "songswavform/TEAR_OUT_THE_LIGHT.wav",
+      "bytes": 94560816,
+      "compressedBytes": 87435135,
+      "crc32": "cf6c904f",
+      "riff": "5249464628e2a20557415645",
+      "format": {
+        "tag": 3,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bytesPerSecond": 384000,
+        "blockAlign": 8,
+        "bitsPerSample": 32,
+        "fmtHex": "0300020080bb000000dc050008002000"
+      },
+      "dataOffset": 816,
+      "dataBytes": 94560000,
+      "duration": 246.25,
+      "sha256": "4be0768452d220724444bb854a2c3fec948a66fa1d6d687051cbbc6f2e301b48",
+      "pcmSha256": "2693a909c3ceae60dc538a10e1cb855f52b51771524d59f491b2117d82a5bc3a",
+      "peak": 1.017439603805542,
+      "chunks": [
+        {
+          "file": "tracks/TEAR_OUT_THE_LIGHT/part-000.bin",
+          "start": 0,
+          "size": 33554432,
+          "sha256": "d6cf94e2fbfde924ac4e1e08c3f00d17fbeb87be9ddfc1c93bc6ec860aed2811"
+        },
+        {
+          "file": "tracks/TEAR_OUT_THE_LIGHT/part-001.bin",
+          "start": 33554432,
+          "size": 33554432,
+          "sha256": "8c901bab1371b5a20db03e6cfbcd42a95c082fbae9698e4bba4e02c9fa9d75bd"
+        },
+        {
+          "file": "tracks/TEAR_OUT_THE_LIGHT/part-002.bin",
+          "start": 67108864,
+          "size": 27451952,
+          "sha256": "29b5bc76631c7244752f3d9015dea753d795a5735fa7172f6465e342bea9acab"
+        }
+      ]
+    },
+    "OUT_THE_BASEMENT": {
+      "name": "songswavform/OUT_THE_BASEMENT.wav",
+      "bytes": 154152816,
+      "compressedBytes": 142841683,
+      "crc32": "d554b22a",
+      "riff": "52494646682f300957415645",
+      "format": {
+        "tag": 3,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bytesPerSecond": 384000,
+        "blockAlign": 8,
+        "bitsPerSample": 32,
+        "fmtHex": "0300020080bb000000dc050008002000"
+      },
+      "dataOffset": 816,
+      "dataBytes": 154152000,
+      "duration": 401.4375,
+      "sha256": "7d8068bddf7d01182e168a8e28dba237b1741bba1a42a5b0fd67e5fdcc5afa51",
+      "pcmSha256": "15b129855f4fad448a4444d3a8967403a8b99764f02fdfee18c46a096ef74cb4",
+      "peak": 1.313403844833374,
+      "chunks": [
+        {
+          "file": "tracks/OUT_THE_BASEMENT/part-000.bin",
+          "start": 0,
+          "size": 33554432,
+          "sha256": "e0b624dbe2d33f32aeabcbcbe0f2475e9692914867c4a489c16609a84d0451f4"
+        },
+        {
+          "file": "tracks/OUT_THE_BASEMENT/part-001.bin",
+          "start": 33554432,
+          "size": 33554432,
+          "sha256": "133d97eb96e97bf2365a2671a4e2838995bf3221ee9f7db6dec0cf1de9062b53"
+        },
+        {
+          "file": "tracks/OUT_THE_BASEMENT/part-002.bin",
+          "start": 67108864,
+          "size": 33554432,
+          "sha256": "499bf2914d6f3fd4e2ebe2cb9d41f363cf3677b584803c496a7ce4dea9c20099"
+        },
+        {
+          "file": "tracks/OUT_THE_BASEMENT/part-003.bin",
+          "start": 100663296,
+          "size": 33554432,
+          "sha256": "a81f3f364552ab5005e7f284db5825ec9669a28a6ac852d2e25b5d78f14f67f5"
+        },
+        {
+          "file": "tracks/OUT_THE_BASEMENT/part-004.bin",
+          "start": 134217728,
+          "size": 19935088,
+          "sha256": "ff0c2cab43caaddfcc9b1e9c422e74a39b163c79108edf8e3dab646544a3f7aa"
+        }
+      ]
+    }
+  }
+}
