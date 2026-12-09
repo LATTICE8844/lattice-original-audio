@@ -295,6 +295,54 @@
           "sha256": "ac1220e4feb4dea73bbf6e9b1f85ffe4604e17ac6f8757733a6c5f6dcc89b55d"
         }
       ]
+    },
+    "ARE_YOU_THERE": {
+      "name": "songswavform/ARE_YOU_THERE.wav",
+      "bytes": 121319912,
+      "compressedBytes": 112266987,
+      "crc32": "ed759c74",
+      "riff": "52494646e0313b0757415645",
+      "format": {
+        "tag": 3,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bytesPerSecond": 352800,
+        "blockAlign": 8,
+        "bitsPerSample": 32,
+        "fmtHex": "0300020044ac00002062050008002000"
+      },
+      "dataOffset": 816,
+      "dataBytes": 121319096,
+      "duration": 343.8749886621315,
+      "sha256": "a7bacbeda2c89c275eea41c788c32edc0a6320ac1cab59357415f19e02184864",
+      "pcmSha256": "507f25db07ab4fdb5180345b96fec7260a1bf96c42534e4476a4d33bf67ccc6e",
+      "peak": 1.1017204523086548,
+      "chunks": [
+        {
+          "file": "tracks/ARE_YOU_THERE/part-000.bin",
+          "start": 0,
+          "size": 33554432,
+          "sha256": "3f6a924b28b1812991007af0b823889670ba71e2e7388be599874acbe8e713de"
+        },
+        {
+          "file": "tracks/ARE_YOU_THERE/part-001.bin",
+          "start": 33554432,
+          "size": 33554432,
+          "sha256": "68ed7044043cbc0bbfc351aacc28214a90a6affa5f0a913fd84b3f0f402a0198"
+        },
+        {
+          "file": "tracks/ARE_YOU_THERE/part-002.bin",
+          "start": 67108864,
+          "size": 33554432,
+          "sha256": "4feeac7092ad9163c1f264cfe3efb31677e412b040d22acca4f5c0f487e33012"
+        },
+        {
+          "file": "tracks/ARE_YOU_THERE/part-003.bin",
+          "start": 100663296,
+          "size": 20656616,
+          "sha256": "dcf51acfad87d7a065004d40d559b55e14341cc5fcccd458c38aaf74afc078ed"
+        }
+      ]
     }
   }
 }
