@@ -97,6 +97,60 @@
           "sha256": "ff0c2cab43caaddfcc9b1e9c422e74a39b163c79108edf8e3dab646544a3f7aa"
         }
       ]
+    },
+    "DRAG_ME": {
+      "name": "songswavform/DRAG_ME.wav",
+      "bytes": 138240816,
+      "compressedBytes": 127895949,
+      "crc32": "2d30667f",
+      "riff": "5249464628633d0857415645",
+      "format": {
+        "tag": 3,
+        "channels": 2,
+        "sampleRate": 48000,
+        "bytesPerSecond": 384000,
+        "blockAlign": 8,
+        "bitsPerSample": 32,
+        "fmtHex": "0300020080bb000000dc050008002000"
+      },
+      "dataOffset": 816,
+      "dataBytes": 138240000,
+      "duration": 360.0,
+      "sha256": "7a22238dcb24139e190ed1063fe03b1160d6f97eab4f78e13a873928ce84c877",
+      "pcmSha256": "203455211da226130616bdcab6a1386cf3e8133f906bdcbd2edbe87bf7541404",
+      "peak": 1.0414879322052002,
+      "chunks": [
+        {
+          "file": "tracks/DRAG_ME/part-000.bin",
+          "start": 0,
+          "size": 33554432,
+          "sha256": "2367b66e9b9cbe71f55367a3e9294b40f31acf1a12c5a3713edb325f6978f991"
+        },
+        {
+          "file": "tracks/DRAG_ME/part-001.bin",
+          "start": 33554432,
+          "size": 33554432,
+          "sha256": "d12a02808d3b57df977150f42ce2de9800be02bbd9eca37d5bb33b5a4dd0a2aa"
+        },
+        {
+          "file": "tracks/DRAG_ME/part-002.bin",
+          "start": 67108864,
+          "size": 33554432,
+          "sha256": "e725a3b8f51dd3dc2979ecd0804ce51a1205ac68e596bc01b7cedeb0e1a4d422"
+        },
+        {
+          "file": "tracks/DRAG_ME/part-003.bin",
+          "start": 100663296,
+          "size": 33554432,
+          "sha256": "37a59c34bcd419a723f391434fe8474dc2d44533c5b8903399738dfb943eb018"
+        },
+        {
+          "file": "tracks/DRAG_ME/part-004.bin",
+          "start": 134217728,
+          "size": 4023088,
+          "sha256": "5c87fff2cd146c6f09c060ee2446efc363b3af5c2f08505506c915d53da9dbd5"
+        }
+      ]
     }
   }
 }
