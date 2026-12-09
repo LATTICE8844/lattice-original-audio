@@ -199,6 +199,54 @@
           "sha256": "c2eb56fba829b925c24d7eaba2658b7628b163f70a26f1c09e93d4dce13fdbe8"
         }
       ]
+    },
+    "TIGHT_WITH_THE_KNOTS": {
+      "name": "songswavform/TIGHT_WITH_THE_KNOTS.wav",
+      "bytes": 118146552,
+      "compressedBytes": 109081937,
+      "crc32": "fbbccbb2",
+      "riff": "52494646f0c50a0757415645",
+      "format": {
+        "tag": 3,
+        "channels": 2,
+        "sampleRate": 44100,
+        "bytesPerSecond": 352800,
+        "blockAlign": 8,
+        "bitsPerSample": 32,
+        "fmtHex": "0300020044ac00002062050008002000"
+      },
+      "dataOffset": 816,
+      "dataBytes": 118145736,
+      "duration": 334.88020408163266,
+      "sha256": "f538b2c379e04fd825fca4525c67222f13d227bf0d8884d4b744b11c08b5f152",
+      "pcmSha256": "b037896833ed8da7534c109fb62af44ce6701a833c3b07926f25689ba4ed7687",
+      "peak": 1.1613601446151733,
+      "chunks": [
+        {
+          "file": "tracks/TIGHT_WITH_THE_KNOTS/part-000.bin",
+          "start": 0,
+          "size": 33554432,
+          "sha256": "52ce38f674294ac39307ad09e260e22c3aaef069ca83d4a4743747e87018dad9"
+        },
+        {
+          "file": "tracks/TIGHT_WITH_THE_KNOTS/part-001.bin",
+          "start": 33554432,
+          "size": 33554432,
+          "sha256": "a41d93c67dc2db0bc8b8318b630c630cc735370c24a33ee5f1065094aa362e98"
+        },
+        {
+          "file": "tracks/TIGHT_WITH_THE_KNOTS/part-002.bin",
+          "start": 67108864,
+          "size": 33554432,
+          "sha256": "4f76459426c61f71463eb4fea1e94c88ccd22053095f1c10ff96ae3e04cc3cd0"
+        },
+        {
+          "file": "tracks/TIGHT_WITH_THE_KNOTS/part-003.bin",
+          "start": 100663296,
+          "size": 17483256,
+          "sha256": "06486ffcf5a4013e37ad416f97fcde4e2dec36bb7115a54f9b8ef71dc0e6e456"
+        }
+      ]
     }
   }
 }
